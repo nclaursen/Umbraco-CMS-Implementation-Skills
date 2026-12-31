@@ -64,7 +64,6 @@ the other.
   (scaffolding, validation, a lint check), bundle it in `scripts/` and point at it, rather than
   asking the agent to re-derive it every run. This is also what lets the conformance checklist be
   enforced by a deterministic CI check on the PR, not just a self-audit.
-- **Build honesty.** Never claim a verified build you didn't run.
 - **Build honesty.** Never claim a verified build, or a check against the source or docs, that you didn't run.
 - **Right place.** build-out/delivery → `plugins/implementation/skills/`; authoring tooling →
   `.claude/skills/`; editor work on content through the CMS Editor MCP →

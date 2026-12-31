@@ -67,7 +67,7 @@ Add the marketplace:
 /plugin marketplace add umbraco/Umbraco-CMS-Implementation-Skills
 ```
 
-Install the plugin:
+Install the plugins:
 ```bash
 /plugin install umbraco-cms-implementation-skills@umbraco-cms-implementation-marketplace
 
@@ -248,8 +248,10 @@ Umbraco-CMS-Implementation-Skills/
 ├── .claude-plugin/marketplace.json      # Marketplace manifest (lists implementation and content editing)
 ├── plugins/
 │   ├── implementation/                  # Implementation plugin
-│       ├── .claude-plugin/plugin.json
-│       └── skills/<skill>/              # SKILL.md, references/, assets/ (markdown only), evals/ — Documented tier, no code
+│   │   ├── .claude-plugin/plugin.json
+│   │   └── skills/<skill>/
+│   │       ├── SKILL.md, assets/, …      # the skill (assets = the shipped source of truth)
+│   │       └── examples/<approach>/      # per-approach validation project (generated at build time)
 │   └── content-editing/                 # Content editing plugin (editors, CMS Editor MCP)
 │       ├── .claude-plugin/plugin.json
 │       └── skills/<skill>/              # SKILL.md, references/, assets/ (markdown only), evals/ — Documented tier, no code
